@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Hot Brief Telegram Public"
+  short_description: "Public-safe two-stage AI Telegram digest workflow with a bundled sender."
+  default_prompt: "Use $ai-hot-brief-telegram-public to build a Stage 1 candidate pool, run a mandatory Stage 2 live-web pass, rank 5 hot items plus 5 watch items, and send the Chinese Telegram digest with the bundled sender."
+
+policy:
+  allow_implicit_invocation: false
